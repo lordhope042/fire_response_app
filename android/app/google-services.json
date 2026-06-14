@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "654664096853",
+    "firebase_url": "https://fire-response-app-7035a-default-rtdb.firebaseio.com",
+    "project_id": "fire-response-app-7035a",
+    "storage_bucket": "fire-response-app-7035a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654664096853:android:5c243aa0fb8c0513fb88dc",
+        "android_client_info": {
+          "package_name": "com.example.fire_response_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsbY6SGC7tZDRd1xR1-SD6iD7uvBfjZs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

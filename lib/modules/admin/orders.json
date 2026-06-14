@@ -1,0 +1,48 @@
+{
+  "reports": {
+    "-report1": {
+      "description": "Fire at Central Market",
+      "latitude": 9.0820,
+      "longitude": 8.6753,
+      "status": "Responding",
+      "timestamp": 1703078400000,
+      "imageUrls": [],
+      "assignedResponders": {
+        "-responder1": {
+          "name": "Fire Station 1",
+          "latitude": 9.0800,
+          "longitude": 8.6700,
+          "timestamp": 1703078500000,
+          "status": "en_route",
+          "vehicleType": "fire_truck",
+          "contact": "+2341234567890"
+        }
+      }
+    }
+  },
+  "responders": {
+    "-responder1": {
+      "name": "Fire Station 1",
+      "currentLocation": {
+        "latitude": 9.0800,
+        "longitude": 8.6700,
+        "timestamp": 1703078500000
+      },
+      "status": "busy",
+      "vehicleType": "fire_truck",
+      "contact": "+2341234567890",
+      "reportId": "-report1"
+    },
+    "-responder2": {
+      "name": "Ambulance Unit 1",
+      "currentLocation": {
+        "latitude": 9.0830,
+        "longitude": 8.6730,
+        "timestamp": 1703078600000
+      },
+      "status": "available",
+      "vehicleType": "ambulance",
+      "contact": "+2341234567891"
+    }
+  }
+}

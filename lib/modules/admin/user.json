@@ -1,0 +1,167 @@
+{
+  "products": {
+    "-OfkkK4Xx9ZKqMcxsbk5": {
+      "category": "Safety",
+      "description": "yjhgtfdsca",
+      "imageUrl": "",
+      "name": "juhgfd",
+      "price": 3452,
+      "timestamp": 1764975792967
+    },
+    "-OflQnfkj_PSdDuwYEDH": {
+      "category": "Clothing",
+      "description": "hoguhj",
+      "imageUrl": "",
+      "name": "jhgfdsz",
+      "price": 4568,
+      "timestamp": 1764987190443
+    },
+    "-Ofmc0uMiyRGnXYwVetv": {
+      "category": "Clothing",
+      "description": "very fire resistant coat",
+      "imageUrl": "",
+      "name": "Coat",
+      "price": 20000,
+      "timestamp": 1765007174364
+    },
+    "-Ofn1ns3f4KiTiBSz6-x": {
+      "category": "Clothing",
+      "description": "4321",
+      "imageUrl": "https://images.unsplash.com/photo-1617854818583-09e7f077a156?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "name": "4321",
+      "price": 432,
+      "timestamp": 1765014191898
+    },
+    "-OfoLvwRVKGxNLAeg0vL": {
+      "category": "Safety",
+      "description": "jhgds",
+      "imageUrl": "",
+      "name": "gff",
+      "price": 55808,
+      "timestamp": 1765036245739
+    }
+  },
+  "reports": {
+    "-OeIo_uI4jFmbVvLuxAw": {
+      "description": "hshshdhs",
+      "imageUrl": "https://res.cloudinary.com/db71hipuo/image/upload/v1763416628/kydc15mcxi1wt2xicaun.jpg",
+      "latitude": 12.6359455,
+      "location": "Lat: 12.6359455, Long: 8.4045449",
+      "longitude": 8.4045449,
+      "status": "Resolved",
+      "timestamp": "2025-11-17T22:57:08.882864"
+    },
+    "-OeN3GX3gYcDWWjCtlZz": {
+      "description": "gghjhxcvbbbht",
+      "imageUrl": "https://res.cloudinary.com/db71hipuo/image/upload/v1763487849/eb7wfk8zca40eqqlvgu4.jpg",
+      "latitude": 12.634845,
+      "location": "Lat: 12.634845, Long: 8.417375",
+      "longitude": 8.417375,
+      "status": "Resolved",
+      "timestamp": "2025-11-18T18:44:08.580253"
+    },
+    "-OeNp-a2Mf4IlUQMhlDw": {
+      "description": "f$d&g&d",
+      "imageUrl": "https://res.cloudinary.com/db71hipuo/image/upload/v1763500624/eqmtjikwsie0kcau3flp.jpg",
+      "latitude": 12.6365067,
+      "location": "Lat: 12.6365067, Long: 8.4106667",
+      "longitude": 8.4106667,
+      "status": "Resolved",
+      "timestamp": "2025-11-18T22:17:04.259241"
+    },
+    "-OfkyH71iRMb9Yf_UHtY": {
+      "description": "fire",
+      "imageUrl": "https://res.cloudinary.com/db71hipuo/image/upload/v1764979450/m7eymfa0gmw13jflszbz.jpg",
+      "latitude": 12.6302106,
+      "location": "Lat: 12.6302106, Long: 8.3946096",
+      "longitude": 8.3946096,
+      "status": "Received",
+      "timestamp": "2025-12-06T01:04:10.370224"
+    }
+  },
+  "users": {
+    "5OZfOe8UeWSkOwdGar7ULpLuISp2": {
+      "createdAt": "2025-12-05T23:31:38.193",
+      "email": "dami@gmail.com",
+      "name": "damibea",
+      "phone": "08033082884",
+      "role": "admin",
+      "uid": "5OZfOe8UeWSkOwdGar7ULpLuISp2"
+    },
+    "CF48TkXhhqbQWjzJAL4Jum3gmgq1": {
+      "createdAt": "2025-12-04T02:25:29.095",
+      "email": "hope@gmail.com",
+      "name": "hope",
+      "phone": "07033087993",
+      "role": "user",
+      "uid": "CF48TkXhhqbQWjzJAL4Jum3gmgq1"
+    },
+    "KYodaUNsM7e3xlG4C0HynTiTwUc2": {
+      "createdAt": "2025-11-21T10:49:05.160928",
+      "email": "asiyamuhammad9044@gmail.com",
+      "name": "firdausi Muhammed ali",
+      "phone": "09066088418",
+      "role": "user",
+      "uid": "KYodaUNsM7e3xlG4C0HynTiTwUc2"
+    },
+    "L22Cyw3mNbVTK6Hbo2efal4uX8H2": {
+      "createdAt": "2025-11-07T01:21:26.980330",
+      "email": "hopechikamso48@gmail.com",
+      "name": "LORDHOPE",
+      "phone": "09044883463",
+      "role": "user",
+      "uid": "L22Cyw3mNbVTK6Hbo2efal4uX8H2"
+    },
+    "RmHtyOUCkxR2ZwsQ9pxCOAgtpnm1": {
+      "createdAt": "2025-12-05T14:44:47.398",
+      "email": "hope1@gmail.com",
+      "name": "hope",
+      "phone": "07033087993",
+      "photoUrl": "https://res.cloudinary.com/db71hipuo/image/upload/v1765007336/yxdssnucuswjrhcxtyao.jpg",
+      "role": "user",
+      "uid": "RmHtyOUCkxR2ZwsQ9pxCOAgtpnm1"
+    },
+    "d1lI1UYlJqVyxIvGbiv3wcnFmDn2": {
+      "createdAt": "2025-11-07T01:08:35.985103",
+      "email": "lordhopechika32@gmail.com",
+      "name": "OKECHUKWU HOPE CHIKAMSO",
+      "phone": "07033087993",
+      "role": "user",
+      "uid": "d1lI1UYlJqVyxIvGbiv3wcnFmDn2"
+    },
+    "m5SvaG6ETLOeSJPd1eBzdDCfQPw2": {
+      "createdAt": "2025-11-17T21:30:42.653",
+      "email": "lordhopechika@gmail.com",
+      "name": "Okechukwu Hope Chikamso",
+      "phone": "07033087993",
+      "role": "user",
+      "uid": "m5SvaG6ETLOeSJPd1eBzdDCfQPw2",
+      "updatedAt": "2025-11-19T19:16:55.399"
+    },
+    "mekKQD4ynadikzpASTNFvrGthg63": {
+      "createdAt": "2025-11-05T11:43:37.948",
+      "email": "07033087993hope@gmail.com",
+      "name": "okechukwu hope chikamso2",
+      "phone": "07033087993",
+      "role": "admin",
+      "uid": "mekKQD4ynadikzpASTNFvrGthg63"
+    },
+    "pnAKfOOScNY7ek56u94iwCnMAcl1": {
+      "createdAt": "2025-11-07T08:41:55.110341",
+      "email": "eliyayohanna225@gmail.com",
+      "name": "eliya yohanna",
+      "phone": "08129097489",
+      "role": "user",
+      "uid": "pnAKfOOScNY7ek56u94iwCnMAcl1",
+      "updatedAt": "2025-11-21T09:50:30.691"
+    },
+    "shY1g1hEr6NnkadPjggzafY2vdI2": {
+      "createdAt": "2025-11-05T10:30:37.733",
+      "email": "lord@gmail.com",
+      "name": "Hope Chikamso",
+      "phone": "07033087993",
+      "role": "responder",
+      "uid": "shY1g1hEr6NnkadPjggzafY2vdI2"
+    }
+  }
+}

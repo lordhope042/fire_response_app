@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350">
+  <defs>
+    <linearGradient id="tealGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="goldFire" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="600" height="350" fill="#FFFFFF" rx="15" ry="15"/>
+
+  <!-- Left Blue Pattern Column -->
+  <rect x="0" y="0" width="70" height="350" fill="#0F172A"/>
+  <g fill="none" stroke="#14B8A6" stroke-width="1.5" opacity="0.3">
+    <path d="M35,20 C50,40 20,60 35,80 C50,100 20,120 35,140 C50,160 20,180 35,200 C50,220 20,240 35,260 C50,280 20,300 35,320 C50,340 20,360 35,380"/>
+    <path d="M15,30 C30,50 0,70 15,90 C30,110 0,130 15,150 C30,170 0,190 15,210 C30,230 0,250 15,270 C30,290 0,310 15,330"/>
+    <path d="M55,15 C70,35 40,55 55,75 C70,95 40,115 55,135 C70,155 40,175 55,195 C70,215 40,235 55,255 C70,275 40,295 55,315"/>
+    <circle cx="35" cy="50" r="5" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="35" cy="150" r="5" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="35" cy="250" r="5" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="35" cy="350" r="5" fill="#14B8A6" opacity="0.5"/>
+  </g>
+
+  <!-- ESTHER Logo (scaled down) -->
+  <g transform="translate(220, 60)">
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#1E293B" stroke-width="1.5" opacity="0.2"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#14B8A6" stroke-width="1" opacity="0.3"/>
+    <circle cx="0" cy="0" r="25" fill="none" stroke="url(#tealGold)" stroke-width="2"/>
+    <text x="0" y="10" font-family="'Georgia', serif" font-size="28" font-weight="bold" fill="#FCD34D" text-anchor="middle">E</text>
+    <ellipse cx="0" cy="0" rx="45" ry="18" fill="none" stroke="#14B8A6" stroke-width="1" opacity="0.4" transform="rotate(-12)"/>
+    <ellipse cx="0" cy="0" rx="35" ry="50" fill="none" stroke="#F59E0B" stroke-width="0.8" opacity="0.3" transform="rotate(18)"/>
+  </g>
+
+  <!-- Company Name -->
+  <text x="220" y="135" font-family="'Georgia', 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="middle" letter-spacing="6">
+    ESTHER
+  </text>
+
+  <!-- Tagline -->
+  <text x="220" y="155" font-family="'Arial', sans-serif" font-size="9" fill="#64748B" text-anchor="middle" letter-spacing="3">
+    CAFE MATERIALS · SUPPLIES
+  </text>
+
+  <!-- Blue accent line -->
+  <rect x="150" y="165" width="140" height="3" fill="#0F172A"/>
+
+  <!-- Name Title (No Johnson) -->
+  <text x="220" y="188" font-family="'Georgia', serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">
+    ESTHER
+  </text>
+
+  <!-- Position -->
+  <text x="220" y="205" font-family="'Arial', sans-serif" font-size="10" fill="#64748B" text-anchor="middle">
+    Cafe Materials Supplier
+  </text>
+
+  <!-- Contact Details -->
+  <g font-family="'Arial', sans-serif" font-size="8" fill="#64748B">
+    <text x="120" y="230" text-anchor="middle">Address: 123 Cafe Avenue,</text>
+    <text x="120" y="243" text-anchor="middle">Benin City, Edo State.</text>
+    <text x="120" y="260" text-anchor="middle">Phone: +234 706 294 9076</text>
+    <text x="120" y="275" text-anchor="middle">Email: esther@cafematerials.com</text>
+  </g>
+
+  <!-- Hexagon Image Placeholder (Right side) -->
+  <g transform="translate(430, 160)">
+    <!-- Hexagon border -->
+    <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30" fill="none" stroke="url(#tealGold)" stroke-width="2"/>
+    <!-- Hexagon inner with gradient -->
+    <polygon points="0,-55 48,-28 48,28 0,55 -48,28 -48,-28" fill="#0F172A" opacity="0.05"/>
+    <!-- Coffee cup icon inside hexagon -->
+    <g transform="translate(0, -5)">
+      <path d="M-12,-15 L-12,10 C-12,18 12,18 12,10 L12,-15 Z" fill="none" stroke="#0F172A" stroke-width="1.5" opacity="0.4"/>
+      <path d="M12,-8 C18,-8 18,2 12,2" fill="none" stroke="#0F172A" stroke-width="1.5" opacity="0.4"/>
+      <path d="M-12,-15 L12,-15" stroke="#0F172A" stroke-width="1.5" opacity="0.4"/>
+      <!-- Steam lines -->
+      <path d="M-4,-25 C-6,-30 -2,-35 -4,-40" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.4"/>
+      <path d="M4,-25 C2,-30 6,-35 4,-40" fill="none" stroke="#F59E0B" stroke-width="1" opacity="0.4"/>
+    </g>
+    <!-- Decorative inner circle -->
+    <circle cx="0" cy="0" r="25" fill="none" stroke="#14B8A6" stroke-width="1" opacity="0.3"/>
+    <!-- Small dots around hexagon -->
+    <circle cx="0" cy="-70" r="2" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="60" cy="-35" r="2" fill="#F59E0B" opacity="0.5"/>
+    <circle cx="60" cy="35" r="2" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="0" cy="70" r="2" fill="#F59E0B" opacity="0.5"/>
+    <circle cx="-60" cy="35" r="2" fill="#14B8A6" opacity="0.5"/>
+    <circle cx="-60" cy="-35" r="2" fill="#F59E0B" opacity="0.5"/>
+  </g>
+
+  <!-- Bottom decorative line -->
+  <line x1="70" y1="340" x2="600" y2="340" stroke="#0F172A" stroke-width="1" opacity="0.1"/>
+
+  <!-- Small corner accents -->
+  <g stroke="#14B8A6" stroke-width="1" opacity="0.2" fill="none">
+    <path d="M10,10 L30,10 L10,30"/>
+    <path d="M590,10 L570,10 L590,30"/>
+    <path d="M10,340 L30,340 L10,320"/>
+    <path d="M590,340 L570,340 L590,320"/>
+  </g>
+</svg>
